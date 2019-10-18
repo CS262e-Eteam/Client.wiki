@@ -27,7 +27,7 @@ they need, and connect sellers and potential buyers.
 
 [User Interface Model](https://github.com/CS262e-Eteam/Client/wiki/User-Interface-Model)
 
-<!–– ## Domain Model
+<!--- ## Domain Model
 <img src = "https://github.com/CS262e-Eteam/Client/blob/master/Domain-Model.png?raw=true" alt = "Domain Model">
 
 ## User Interface Model
