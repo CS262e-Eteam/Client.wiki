@@ -20,6 +20,7 @@ and  also reach a wider audience. We will also gain experience working with data
 and users will need to be stored and accessed. We believe that this new implementation of a
 marketplace will allow students an easy way of posting items they have for sale, search for items
 they need, and connect sellers and potential buyers.
+##Information for Shareholders
 
 [Supplemental Specification](https://github.com/CS262e-Eteam/Client/wiki/Supplemental-Specifications)
 
