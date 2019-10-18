@@ -22,7 +22,7 @@ marketplace will allow students an easy way of posting items they have for sale,
 they need, and connect sellers and potential buyers.
 
 ## Domain Model
-<img src = "https://github.com/CS262e-Eteam/Client/blob/master/Domain-Model.png?raw=true" alt = "Domain Model>
+<img src = "https://github.com/CS262e-Eteam/Client/blob/master/Domain-Model.png?raw=true" alt = "Domain Model">
 
 ## User Interface Model
 <img src = "https://github.com/CS262e-Eteam/Client/blob/master/User-Interface-Model.jpg?raw=true" style="max-width:100%;" alt="User Interface Model">
