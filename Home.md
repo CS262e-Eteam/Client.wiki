@@ -23,4 +23,6 @@ they need, and connect sellers and potential buyers.
 
 ## Domain Model
 <img src = "https://github.com/CS262e-Eteam/Client/blob/master/Domain-Model.png?raw=true">
-Currently being made.
+
+## User Interface Model
+<img src = "https://slack-files.com/TNBF9SY93-FPASCSKN3-9f9cd6de29">
