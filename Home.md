@@ -25,4 +25,4 @@ they need, and connect sellers and potential buyers.
 <img src = "https://github.com/CS262e-Eteam/Client/blob/master/Domain-Model.png?raw=true">
 
 ## User Interface Model
-<img src = "https://slack-files.com/TNBF9SY93-FPASCSKN3-9f9cd6de29">
+<img src = "https://cs262e-eteam.slack.com/files/UN5313Q1X/FPASCSKN3/img_5074.png">
