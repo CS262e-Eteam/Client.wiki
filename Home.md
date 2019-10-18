@@ -21,6 +21,8 @@ and users will need to be stored and accessed. We believe that this new implemen
 marketplace will allow students an easy way of posting items they have for sale, search for items
 they need, and connect sellers and potential buyers.
 
+[Supplemental Specification](https://github.com/CS262e-Eteam/Client/wiki/Supplemental-Specifications)
+
 ## Domain Model
 <img src = "https://github.com/CS262e-Eteam/Client/blob/master/Domain-Model.png?raw=true" alt = "Domain Model">
 
