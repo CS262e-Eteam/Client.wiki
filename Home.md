@@ -1,5 +1,5 @@
 # Welcome to the Client wiki for Calvin Marketplace!
-## Information for Shareholders
+## Information for Stakeholders
 
 [Supplemental Specification](https://github.com/CS262e-Eteam/Client/wiki/Supplemental-Specifications)
 
