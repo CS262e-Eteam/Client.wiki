@@ -1,4 +1,4 @@
-###Elaboration 2:
+### Elaboration 2:
  - Home screen should display a list of items (following previous goals and) that:
     - can be clicked on to show details
     - can be Favorited 
@@ -15,7 +15,7 @@
 **As of November 1, 2019**
 
 
-###Elaboration 1:
+### Elaboration 1:
  - Home screen should display initially.
  - Header at the top of home screen should display the title "Calvin Marketplace".
  - Header should scroll and collapse down to just the title.
