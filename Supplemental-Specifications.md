@@ -1,4 +1,5 @@
 ### Elaboration 2:
+Usability
  - Home screen should display a list of items (following previous goals and) that:
     - can be clicked on to show details
     - can be Favorited 
@@ -7,11 +8,16 @@
         - Option for all items, just books, or just clothing
         - Location for the add item button
         - Location for the login button
- - Navigation between screens using Flutter's Navigator stack.
- - Screens to login and sign up to the app.
+        - Screens to login and sign up to the app.
  - Beautify already made screens up to standards. Especially on edit-item.
- - Expand database schema to Firebase style (not an SQL structure).
+Reliability
+ - Navigation between screens using Flutter's Navigator stack to avoid errors.
+ - Expand database schema to Firebase style (not an SQL structure) for accurate storage of data.
  - Start process of database linking to app.
+Performance
+ - return items in group to ensure speed of page generations
+Supportability
+ - able to be on Android and IOS
 **As of November 1, 2019**
 
 
