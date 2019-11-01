@@ -10,14 +10,18 @@ Usability
         - Location for the login button
         - Screens to login and sign up to the app.
  - Beautify already made screens up to standards. Especially on edit-item.
+
 Reliability
  - Navigation between screens using Flutter's Navigator stack to avoid errors.
  - Expand database schema to Firebase style (not an SQL structure) for accurate storage of data.
  - Start process of database linking to app.
+
 Performance
  - return items in group to ensure speed of page generations
+
 Supportability
  - able to be on Android and IOS
+
 **As of November 1, 2019**
 
 
