@@ -28,9 +28,9 @@ If so, what is the first thing you want to click on? Is it clear to you what all
 
 2.	General tasks – I’ll ask you to do some of the following tasks, depending upon how much time we have together: 
 
-- a.	Say you want to see the details for black Adidas shoes on the landing page. Can you view its details? 
+a.	Say you want to see the details for black Adidas shoes on the landing page. Can you view its details? 
 
-&nbsp;&nbsp;&nbsp;&nbsp;b.	If you currently don’t have an account, can you create an account?
+b.	If you currently don’t have an account, can you create an account?
 
 c.	To be able to list an item for sale you have to be logged in. Can you log into the app?
 
