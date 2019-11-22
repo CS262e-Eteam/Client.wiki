@@ -28,7 +28,7 @@ If so, what is the first thing you want to click on? Is it clear to you what all
 
 2.	General tasks – I’ll ask you to do some of the following tasks, depending upon how much time we have together: 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Say you want to see the details for black Adidas shoes on the landing page. Can you view its details? 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a.	Say you want to see the details for black Adidas shoes on the landing page. Can you view its details? 
 
 &nbsp;&nbsp;&nbsp;&nbsp;b.	If you currently don’t have an account, can you create an account?
 
