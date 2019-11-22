@@ -22,11 +22,11 @@ Before we begin, do you have any questions for me?
 
 **The Test**
 
-1. Reactions to the application – Open the app and tell us your general impression of the app. Is there something that immediately jumped out at you and grabbed your attention? Are you tempted to click on anything? 
+- Reactions to the application – Open the app and tell us your general impression of the app. Is there something that immediately jumped out at you and grabbed your attention? Are you tempted to click on anything? 
 
 If so, what is the first thing you want to click on? Is it clear to you what all the elements on the landing page are?
 
-2. General tasks – I’ll ask you to do some of the following tasks, depending upon how much time we have together: 
+- General tasks – I’ll ask you to do some of the following tasks, depending upon how much time we have together: 
    - Say you want to see the details for black Adidas shoes on the landing page. Can you view its details? 
    - If you currently don’t have an account, can you create an account?
    - To be able to list an item for sale you have to be logged in. Can you log into the app?
@@ -35,7 +35,7 @@ If so, what is the first thing you want to click on? Is it clear to you what all
    - Say you see an item you want to buy. Can you contact the seller?
    - Can you just look at textbooks? 
    - Can you look at all the items you have currently listed for sale? 
-3. Final observations – Do you have any final observations on the application? Would you consider using it?
+- Final observations – Do you have any final observations on the application? Would you consider using it?
 
 **Thanks**
 
