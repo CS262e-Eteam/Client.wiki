@@ -43,7 +43,5 @@ Many thanks for your willingness to help us test the new Calvin Marketplace app.
 
 We’ll contact you soon with a summary of what we found and how we hope to use it to improve the site. We’ll keep the data from your individual session private and will only release aggregate data.  
 
-<style type="text/css">
-    ol ol { list-style-type: lower-alpha; }
-</style>
+
 
