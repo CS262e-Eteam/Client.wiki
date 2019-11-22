@@ -9,6 +9,8 @@
 
 [Database Schema](https://github.com/CS262e-Eteam/Client/wiki/Database-Schema)
 
+[Testability](https://github.com/CS262e-Eteam/Client/wiki/Testability)
+
 <!--- ## Domain Model
 <img src = "https://github.com/CS262e-Eteam/Client/blob/master/Domain-Model.png?raw=true" alt = "Domain Model">
 
