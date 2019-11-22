@@ -27,14 +27,14 @@ Before we begin, do you have any questions for me?
 If so, what is the first thing you want to click on? Is it clear to you what all the elements on the landing page are?
 
 2. General tasks – I’ll ask you to do some of the following tasks, depending upon how much time we have together: 
-   a. Say you want to see the details for black Adidas shoes on the landing page. Can you view its details? 
-   b. If you currently don’t have an account, can you create an account?
-   c. To be able to list an item for sale you have to be logged in. Can you log into the app?
-   d. One of our features is to be able to favorite an item. Can you favorite an item? 
-   e. The main feature of this app is to be able to list items to sell. Can you list a book for sale?
-   f. Say you see an item you want to buy. Can you contact the seller?
-   g. Can you just look at textbooks? 
-   h. Can you look at all the items you have currently listed for sale? 
+   - Say you want to see the details for black Adidas shoes on the landing page. Can you view its details? 
+   - If you currently don’t have an account, can you create an account?
+   - To be able to list an item for sale you have to be logged in. Can you log into the app?
+   - One of our features is to be able to favorite an item. Can you favorite an item? 
+   - The main feature of this app is to be able to list items to sell. Can you list a book for sale?
+   - Say you see an item you want to buy. Can you contact the seller?
+   - Can you just look at textbooks? 
+   - Can you look at all the items you have currently listed for sale? 
 3. Final observations – Do you have any final observations on the application? Would you consider using it?
 
 **Thanks**
