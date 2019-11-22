@@ -1,5 +1,6 @@
-ol ol { list-style-type: lower-alpha; }
-
+<style type="text/css">
+    ol ol { list-style-type: lower-alpha; }
+</style>
 Usability Test: **Calvin Market Place App**
 
 Fall, 2019
