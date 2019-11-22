@@ -23,16 +23,27 @@ Before we begin, do you have any questions for me?
 The Test
 
 1.	Reactions to the application – Open the app and tell us your general impression of the app. Is there something that immediately jumped out at you and grabbed your attention? Are you tempted to click on anything? If so, what is the first thing you want to click on? Is it clear to you what all the elements on the landing page are?
+
 2.	General tasks – I’ll ask you to do some of the following tasks, depending upon how much time we have together: 
+
 a.	Say you want to see the details for black Adidas shoes on the landing page. Can you view its details? 
+
 b.	If you currently don’t have an account, can you create an account?
+
 c.	To be able to list an item for sale you have to be logged in. Can you log into the app?
+
 d.	One of our features is to be able to favorite an item. Can you favorite an item? 
+
 e.	The main feature of this app is to be able to list items to sell. Can you list a book for sale?
+
 f.	Say you see an item you want to buy. Can you contact the seller?
+
 g.	Can you just look at textbooks? 
+
 h.	Can you look at all the items you have currently listed for sale? 
+
 3.	Final observations – Do you have any final observations on the application? Would you consider using it?
+
 Thanks
 
 Many thanks for your willingness to help us test the new Calvin Marketplace app. This application is new and has not been deployed for public use, so we appreciate your help in improving its usability. 
